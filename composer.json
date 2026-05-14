@@ -1,0 +1,8 @@
+{
+    "name": "tellus/utlagg",
+    "description": "Biocafé Tellus – Utläggsapp backend",
+    "require": {
+        "tecnickcom/tcpdf": "^6.6",
+        "phpmailer/phpmailer": "^6.9"
+    }
+}
